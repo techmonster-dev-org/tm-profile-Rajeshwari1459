@@ -74,8 +74,8 @@
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Speed up I/O-bound work with threads and learn why the GIL means threads help I/O but not CPU-bound code, plus thread safety with locks. | ⬜ Not started | — | — | — |
-| Use multiprocessing to parallelize CPU-bound work across cores, learning processes vs threads, Pool/map, and the cost of inter-process communication. | ⬜ Not started | — | — | — |
+| Speed up I/O-bound work with threads and learn why the GIL means threads help I/O but not CPU-bound code, plus thread safety with locks. | ⬜ Not started | ⚠️ Unverified | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/97) |
+| Use multiprocessing to parallelize CPU-bound work across cores, learning processes vs threads, Pool/map, and the cost of inter-process communication. | ⬜ Not started | ⚠️ Unverified | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/98) |
 | Isolate external dependencies with unittest.mock (patch, Mock, monkeypatch) and measure test thoroughness with coverage, learning to test code that talks to networks, time, or files. | ⬜ Not started | — | — | — |
 | Learn async/await, coroutines, and the event loop by building an async program, understanding how single-threaded concurrency handles many I/O operations. | ⬜ Not started | — | — | — |
 | Use ThreadPoolExecutor and ProcessPoolExecutor for a unified, high-level pool API, learning futures, executor.map, as_completed, and choosing the right pool. | ⬜ Not started | — | — | — |
