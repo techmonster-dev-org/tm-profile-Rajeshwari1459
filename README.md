@@ -1,12 +1,12 @@
 # Rajeshwari1459 — Verified Developer Profile
 
-> Certified by TechMonster · Profile updated 2026-12-02
+> Certified by TechMonster · Profile updated 2026-12-08
 
 ## Tracks
 
 | Track | Progress | Status | Detail |
 |---|---|---|---|
-| Frontend Engineering | [████░░░░░░░░░░░] 28% | 🟡 Needs a Nudge | [→ Full breakdown](./frontend/README.md) |
+| Frontend Engineering | [░░░░░░░░░░░░░░░] 0% | 🟡 Needs a Nudge | [→ Full breakdown](./frontend/README.md) |
 | Frontend Advanced — Next.js | [████░░░░░░░░░░░] 24% | 🟡 Needs a Nudge | [→ Full breakdown](./frontend-advanced/README.md) |
 | Python Core (Beginner to Advanced) | [████░░░░░░░░░░░] 25% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
 
