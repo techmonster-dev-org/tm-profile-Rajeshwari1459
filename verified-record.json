@@ -1,14 +1,14 @@
 {
   "student": "Rajeshwari1459",
-  "generatedAt": "2026-12-02T00:09:16.1622777Z",
+  "generatedAt": "2026-12-08T00:14:17.9594031Z",
   "verifiedBy": "techmonster-dev",
   "tracks": [
     {
       "track": "frontend",
       "trackTitle": "Frontend Engineering",
-      "progressPct": 28,
+      "progressPct": 0,
       "status": "stuck",
-      "verifiedCount": 20,
+      "verifiedCount": 0,
       "detailUrl": "./frontend/verified-record.json"
     },
     {
