@@ -1,106 +1,106 @@
 # Frontend Engineering — Full Track Record
 
-**Rajeshwari1459-frontend** · [← Back to profile](../README.md) · Updated 2026-12-02
+**Rajeshwari1459** · [← Back to profile](../README.md) · Updated 2026-12-08
 
 ## Progress
 
-[██████░░░░░░░░░░░░░░] 28%   (20 of 71 projects completed)
+[░░░░░░░░░░░░░░░░░░░░] 0%   (0 of 71 projects completed)
 
 ## Computer & Git Basics
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
+| Portfolio homepage written in Markdown | ⬜ Not started | — | — | — |
+| Push your first repo to GitHub | ⬜ Not started | — | — | — |
+| Clone + commit via the VS Code Source Control panel | ⬜ Not started | — | — | — |
+| Create notes + demo screen recording | ⬜ Not started | — | — | — |
+| Create a `work/README.md` personal page | ⬜ Not started | — | — | — |
+| Build a folder structure + `work/README.md` | ⬜ Not started | — | — | — |
 | Repo with a branch workflow demo | ⬜ Not started | — | — | — |
-| Create notes + demo screen recording | ⬜ Not started | ⚠️ Unverified | 2026-10-27 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/9) |
-| Portfolio homepage written in Markdown | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/12) |
-| Create a `work/README.md` personal page | ⬜ Not started | ⚠️ Unverified | 2026-10-27 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/10) |
-| Push your first repo to GitHub | ⏳ Needs work | ⚠️ Unverified | 2026-10-27 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/11) |
-| Clone + commit via the VS Code Source Control panel | ⏳ Needs work | ⚠️ Unverified | 2026-06-11 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/4) |
-| Build a folder structure + `work/README.md` | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/13) |
 
 ## HTML & CSS
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Contact form | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/19) |
-| 3x3 photo gallery | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/17) |
-| Styled resume page | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/15) |
-| Simple Tailwind page | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/21) |
-| Custom color theme | ⏳ Needs work | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/25) |
-| Profile + social links layout | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/16) |
-| Dark/light theme toggle | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/24) |
-| Pricing page | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/23) |
-| Responsive landing page | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/18) |
-| Personal bio page | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/14) |
-| Tailwind navbar + hero | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/22) |
-| Button hover animation | ⏳ Needs work | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/20) |
+| Personal bio page | ⬜ Not started | — | — | — |
+| Contact form | ⬜ Not started | — | — | — |
+| Styled resume page | ⬜ Not started | — | — | — |
+| Responsive landing page | ⬜ Not started | — | — | — |
+| Simple Tailwind page | ⬜ Not started | — | — | — |
+| Dark/light theme toggle | ⬜ Not started | — | — | — |
+| Button hover animation | ⬜ Not started | — | — | — |
+| Profile + social links layout | ⬜ Not started | — | — | — |
+| 3x3 photo gallery | ⬜ Not started | — | — | — |
+| Tailwind navbar + hero | ⬜ Not started | — | — | — |
+| Pricing page | ⬜ Not started | — | — | — |
+| Custom color theme | ⬜ Not started | — | — | — |
 
 ## JavaScript Fundamentals
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Image slider | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/41) |
-| Stopwatch | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/37) |
-| Portfolio website | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/44) |
-| Typing test app | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/34) |
-| Weather app (public API) | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/36) |
-| Drag & drop todo board | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/43) |
-| Color flipper | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/28) |
-| Expense tracker | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/38) |
-| Quiz app | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/39) |
-| Movie search (API) | ⏳ Needs work | ✅ Verified | 2026-11-07 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/77) |
-| User preferences app | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/47) |
-| Digital clock | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/30) |
-| Random quote generator | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/27) |
-| Calculator | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/26) |
-| Search with debounce | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/45) |
-| Dictionary app (API) | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/40) |
-| BMI calculator | ⏳ Needs work | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/35) |
-| Password generator | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/31) |
-| Counter with save history | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/33) |
-| Notes app | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/32) |
-| Event propagation demo | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/46) |
-| Data visualization dashboard | ⏳ Needs work | ✅ Verified | 2026-11-05 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/75) |
-| Todo list (localStorage) | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/29) |
+| Image slider | ⬜ Not started | — | — | — |
+| Event propagation demo | ⬜ Not started | — | — | — |
+| Random quote generator | ⬜ Not started | — | — | — |
+| Movie search (API) | ⬜ Not started | — | — | — |
+| Todo list (localStorage) | ⬜ Not started | — | — | — |
+| Weather app (public API) | ⬜ Not started | — | — | — |
+| Counter with save history | ⬜ Not started | — | — | — |
+| Password generator | ⬜ Not started | — | — | — |
+| Drag & drop todo board | ⬜ Not started | — | — | — |
+| Typing test app | ⬜ Not started | — | — | — |
+| Stopwatch | ⬜ Not started | — | — | — |
+| Data visualization dashboard | ⬜ Not started | — | — | — |
+| Color flipper | ⬜ Not started | — | — | — |
+| Notes app | ⬜ Not started | — | — | — |
+| BMI calculator | ⬜ Not started | — | — | — |
+| Digital clock | ⬜ Not started | — | — | — |
+| Expense tracker | ⬜ Not started | — | — | — |
+| Search with debounce | ⬜ Not started | — | — | — |
+| Dictionary app (API) | ⬜ Not started | — | — | — |
+| Calculator | ⬜ Not started | — | — | — |
+| Quiz app | ⬜ Not started | — | — | — |
+| Portfolio website | ⬜ Not started | — | — | — |
+| User preferences app | ⬜ Not started | — | — | — |
 
 ## TypeScript
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Form validation with TS | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/51) |
-| Portfolio rebuild in TS | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/57) |
-| Data types playground | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/50) |
-| TypeScript Todo App | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/49) |
-| Convert JS Calculator to TS | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/48) |
-| Weather app in TS | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/56) |
-| Rebuild expense tracker in TS | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/54) |
-| API fetch + TS typing | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/52) |
-| Rebuild quiz app in TS | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/53) |
-| TS utility functions library | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/55) |
+| Weather app in TS | ⬜ Not started | — | — | — |
+| TS utility functions library | ⬜ Not started | — | — | — |
+| Portfolio rebuild in TS | ⬜ Not started | — | — | — |
+| Rebuild expense tracker in TS | ⬜ Not started | — | — | — |
+| Convert JS Calculator to TS | ⬜ Not started | — | — | — |
+| API fetch + TS typing | ⬜ Not started | — | — | — |
+| TypeScript Todo App | ⬜ Not started | — | — | — |
+| Form validation with TS | ⬜ Not started | — | — | — |
+| Rebuild quiz app in TS | ⬜ Not started | — | — | — |
+| Data types playground | ⬜ Not started | — | — | — |
 
 ## React & Next.js
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| News feed (API) | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/72) |
-| Movie search | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/62) |
-| Form builder | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/74) |
-| Recipe finder | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/64) |
-| Counter app | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/59) |
-| Pagination list | ⏳ Needs work | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/66) |
-| Deploy your app | ⏳ Needs work | ⚠️ Unverified | 2026-11-07 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/78) |
-| GitHub user finder | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/63) |
-| Accordion | ⬜ Not started | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/68) |
-| Todo list | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/60) |
-| Custom hooks library | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/73) |
-| Weather app | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/61) |
-| Image gallery | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/65) |
-| First Next.js app | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/69) |
-| Tabs UI | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/67) |
-| Notes app | ✅ Pass | ✅ Verified | 2026-11-05 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/76) |
-| Weather app in Next | ✅ Pass | ✅ Verified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/71) |
-| First React app | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/58) |
-| Blog dynamic route | ⏳ Needs work | ⚠️ Unverified | 2026-11-04 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-frontend/issues/70) |
+| Movie search | ⬜ Not started | — | — | — |
+| Custom hooks library | ⬜ Not started | — | — | — |
+| First React app | ⬜ Not started | — | — | — |
+| Deploy your app | ⬜ Not started | — | — | — |
+| Accordion | ⬜ Not started | — | — | — |
+| First Next.js app | ⬜ Not started | — | — | — |
+| Image gallery | ⬜ Not started | — | — | — |
+| Form builder | ⬜ Not started | — | — | — |
+| Todo list | ⬜ Not started | — | — | — |
+| Notes app | ⬜ Not started | — | — | — |
+| Blog dynamic route | ⬜ Not started | — | — | — |
+| GitHub user finder | ⬜ Not started | — | — | — |
+| Recipe finder | ⬜ Not started | — | — | — |
+| Tabs UI | ⬜ Not started | — | — | — |
+| Weather app in Next | ⬜ Not started | — | — | — |
+| Weather app | ⬜ Not started | — | — | — |
+| Counter app | ⬜ Not started | — | — | — |
+| News feed (API) | ⬜ Not started | — | — | — |
+| Pagination list | ⬜ Not started | — | — | — |
 
 ---
 *Machine-readable proof with commit SHA anchors: [verified-record.json](./verified-record.json)*
