@@ -4,7 +4,7 @@
 
 ## Progress
 
-[█████░░░░░░░░░░░░░░░] 25%   (12 of 48 projects completed)
+[█████░░░░░░░░░░░░░░░] 27%   (13 of 48 projects completed)
 
 ## Language Fundamentals
 
@@ -44,7 +44,7 @@
 | Model a bank account with classes to learn __init__, instance vs class attributes, methods, and the role of self. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/66) |
 | Build a Vector and a Money class implementing __repr__/__str__, __eq__/__hash__, __add__, comparison, and __len__ to learn how Python's data model makes objects behave like built-ins. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/67) |
 | Add alternative constructors and utility methods to a Date/Color class to learn @classmethod, @staticmethod, and how they differ from instance methods. | ⬜ Not started | ⚠️ Unverified | 2026-11-24 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/74) |
-| Model a shape hierarchy to learn inheritance, method overriding, super(), and how Python resolves methods across multiple base classes (the MRO). | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/68) |
+| Model a shape hierarchy to learn inheritance, method overriding, super(), and how Python resolves methods across multiple base classes (the MRO). | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/110) |
 
 ## Modules, Packaging & Environments
 
