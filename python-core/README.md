@@ -4,7 +4,7 @@
 
 ## Progress
 
-[█████░░░░░░░░░░░░░░░] 27%   (13 of 48 projects completed)
+[██████░░░░░░░░░░░░░░] 29%   (14 of 48 projects completed)
 
 ## Language Fundamentals
 
@@ -38,7 +38,7 @@
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
 | Model a bank account with classes to learn __init__, instance vs class attributes, methods, and the role of self. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/66) |
-| Use @property, setters, and computed attributes to enforce invariants and expose a clean interface, learning Python's convention-based encapsulation. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/69) |
+| Use @property, setters, and computed attributes to enforce invariants and expose a clean interface, learning Python's convention-based encapsulation. | ✅ Pass | ✅ Verified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/113) |
 | Model a shape hierarchy to learn inheritance, method overriding, super(), and how Python resolves methods across multiple base classes (the MRO). | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/110) |
 | Define a payment-processor interface with abc.ABC and @abstractmethod so subclasses are forced to implement required methods, learning interface-based design. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/70) |
 | Model a Car built from an Engine, Wheels, and a Logger to learn composition, delegation, and dependency injection — and when they beat inheritance. | ⬜ Not started | ⚠️ Unverified | 2026-11-24 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/73) |
