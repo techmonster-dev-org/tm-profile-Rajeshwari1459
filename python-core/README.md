@@ -37,7 +37,7 @@
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Define a payment-processor interface with abc.ABC and @abstractmethod so subclasses are forced to implement required methods, learning interface-based design. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/70) |
+| Define a payment-processor interface with abc.ABC and @abstractmethod so subclasses are forced to implement required methods, learning interface-based design. | ⏳ Needs work | ✅ Verified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/115) |
 | Implement Strategy, Factory, and a Pythonic Singleton/registry, learning how Python's first-class functions and modules simplify classic OO patterns. | ⬜ Not started | ⚠️ Unverified | 2026-11-24 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/75) |
 | Use @property, setters, and computed attributes to enforce invariants and expose a clean interface, learning Python's convention-based encapsulation. | ✅ Pass | ✅ Verified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/113) |
 | Model a bank account with classes to learn __init__, instance vs class attributes, methods, and the role of self. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/66) |
