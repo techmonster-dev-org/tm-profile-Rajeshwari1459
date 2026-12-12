@@ -38,13 +38,13 @@
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
 | Build a Vector and a Money class implementing __repr__/__str__, __eq__/__hash__, __add__, comparison, and __len__ to learn how Python's data model makes objects behave like built-ins. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/67) |
-| Implement Strategy, Factory, and a Pythonic Singleton/registry, learning how Python's first-class functions and modules simplify classic OO patterns. | ⬜ Not started | ⚠️ Unverified | 2026-11-24 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/75) |
+| Implement Strategy, Factory, and a Pythonic Singleton/registry, learning how Python's first-class functions and modules simplify classic OO patterns. | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/119) |
 | Use @property, setters, and computed attributes to enforce invariants and expose a clean interface, learning Python's convention-based encapsulation. | ✅ Pass | ✅ Verified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/113) |
 | Define a payment-processor interface with abc.ABC and @abstractmethod so subclasses are forced to implement required methods, learning interface-based design. | ⏳ Needs work | ✅ Verified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/115) |
 | Model a shape hierarchy to learn inheritance, method overriding, super(), and how Python resolves methods across multiple base classes (the MRO). | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/110) |
 | Model a bank account with classes to learn __init__, instance vs class attributes, methods, and the role of self. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/66) |
-| Model a Car built from an Engine, Wheels, and a Logger to learn composition, delegation, and dependency injection — and when they beat inheritance. | ⬜ Not started | ⚠️ Unverified | 2026-11-24 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/73) |
-| Add alternative constructors and utility methods to a Date/Color class to learn @classmethod, @staticmethod, and how they differ from instance methods. | ⬜ Not started | ⚠️ Unverified | 2026-11-24 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/74) |
+| Model a Car built from an Engine, Wheels, and a Logger to learn composition, delegation, and dependency injection — and when they beat inheritance. | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/117) |
+| Add alternative constructors and utility methods to a Date/Color class to learn @classmethod, @staticmethod, and how they differ from instance methods. | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/118) |
 
 ## Modules, Packaging & Environments
 
