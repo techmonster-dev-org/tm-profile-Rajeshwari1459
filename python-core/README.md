@@ -50,11 +50,11 @@
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Publish your package to TestPyPI with twine, then install it back with pip — the full release loop, practiced safely on the test index. | ⬜ Not started | ❌ Failed | 2026-11-28 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/85) |
+| Publish your package to TestPyPI with twine, then install it back with pip — the full release loop, practiced safely on the test index. | ⏳ Needs work | ✅ Verified | 2026-12-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/137) |
 | Use a modern tool (uv or Poetry) to resolve, lock, and reproduce dependencies, learning version constraints, lockfiles, and how dependency resolution handles conflicts. | ⬜ Not started | ⚠️ Unverified | 2026-11-28 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/86) |
 | Organize modules into an installable package with a src layout, __init__.py, and a clean public API, learning how real Python projects are structured. | ✅ Pass | ✅ Verified | 2026-12-18 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/126) |
 | Turn your package into an installable command-line tool using project.scripts entry points and argparse, so users can run it by name after pip install. | ⬜ Not started | ❌ Failed | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/87) |
-| Write a pyproject.toml, build a wheel and sdist, and install your package locally (editable) — the modern, standardized way to package Python. | ⬜ Not started | ⚠️ Unverified | 2026-11-28 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/84) |
+| Write a pyproject.toml, build a wheel and sdist, and install your package locally (editable) — the modern, standardized way to package Python. | ⏳ Needs work | ⚠️ Unverified | 2026-12-23 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/136) |
 | Split a script into multiple modules and learn how Python's import system works: import vs from-import, absolute vs relative imports, __name__, and how sys.path resolves modules. | ✅ Pass | ✅ Verified | 2026-12-19 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/132) |
 | Create isolated environments with venv, install and pin dependencies with pip and requirements.txt, and learn why isolation and reproducibility matter. | ⬜ Not started | ⚠️ Unverified | 2026-12-18 | [→](https://github.com/techmonster-dev-org/tm-student-Rajeshwari1459-python-core/issues/127) |
 
